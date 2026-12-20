@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Noto Sans Thai", "Leelawadee UI", "Tahoma", system-ui, -apple-system, sans-serif;
+}
+
+/* Native <dialog> modal best practices (Modern Web Guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+  margin: auto;
+  max-width: min(92vw, 28rem);
+  width: 100%;
+  border: 0;
+  padding: 0;
+  border-radius: 1.25rem;
+  background: transparent;
+}
+
+dialog::backdrop {
+  background-color: rgba(28, 25, 23, 0.55);
+  backdrop-filter: blur(3px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
